@@ -8,7 +8,7 @@ English (professional) · Telugu (native) · Hindi (working) · Tamil (elementar
 
 ## Summary
 
-Java developer with 12 years of experience, now leading release engineering for Oracle Fusion — the pipeline that ships Fusion to every customer. Works across a mixed-language codebase (Go, Python, Java, JavaScript, VB) and owns the base images customer deployments start from. Earlier: microservice platforms, cloud data pipelines, and the architecture that replaced a licensed capture platform with open-source components.
+Java developer with 12 years of experience, now leading release engineering for Oracle Fusion — the pipeline that ships Fusion to every customer. Works across a mixed-language codebase (Go, Python, Java, JavaScript, VB) and owns how those builds run. Earlier: microservice platforms, cloud data pipelines, and the architecture that replaced a licensed capture platform with open source.
 
 ## Experience
 
@@ -17,7 +17,7 @@ Java developer with 12 years of experience, now leading release engineering for 
 **Project Lead (previously Senior Software Engineer)** · April 2021 – Present · Hyderabad
 
 - Release engineering for Oracle Fusion: the team is responsible for releasing Fusion to customers, and I lead its build and release tooling.
-- Automate compilation and packaging for the mixed-language stack — Go, Python, Java, JavaScript and VB projects — through release automation written in Groovy.
+- Own how builds run: monorepo orchestration and Groovy build automation across Go, Python, Java, JavaScript and VB projects, plus day-to-day support for build issues raised by service teams.
 - Own the base images every customer deployment starts from, cutting repeat work and CVE exposure at the OS and toolchain level.
 - Work closely with the security team on vulnerability and patch handling, and support users through security issues in their environments.
 
@@ -29,13 +29,9 @@ Java developer with 12 years of experience, now leading release engineering for 
 
 - Built internal enterprise tools on a microservice architecture — Spring Boot and Python Flask services behind an Angular front end — owning features from API design through to UI integration.
 
-*Azure data pipeline for a major bank — Data Factory, Logic Apps (2019 – 2020)*
+*Azure pipeline and legacy migration — Data Factory, Logic Apps, AWS Lambda (2019 – 2020)*
 
-- Designed the ETL pipeline for a major bank in Azure Data Factory and Logic Apps.
-
-*Legacy web migration — AWS Lambda, Python (2019)*
-
-- Migrated legacy sites to static HTML front ends backed by serverless Python microservices on AWS Lambda.
+- Designed a major bank's ETL pipeline in Azure Data Factory and Logic Apps, and migrated legacy sites to static HTML front ends backed by serverless Python microservices on AWS Lambda.
 
 ### Tata Consultancy Services
 
@@ -55,7 +51,7 @@ Java developer with 12 years of experience, now leading release engineering for 
 - **Languages:** Java, Python, Groovy, Go, C#, JavaScript, SQL, Visual Basic
 - **Frameworks & libraries:** Spring Boot, Flask, Angular, .NET, jQuery, scikit-learn, TensorFlow
 - **Cloud & platforms:** AWS (Lambda), Azure (Data Factory, Logic Apps, Databricks), Google Cloud (Vision API)
-- **Build & release:** release automation, multi-language builds, container base images, CVE remediation, patching
+- **Build & release:** monorepo orchestration, multi-language builds, container base images, CVE remediation
 - **Tools & data:** Git, Docker, IntelliJ IDEA, VS Code, Kofax, Captiva · Oracle, MySQL, SQL Server
 
 ## Education
@@ -69,4 +65,4 @@ Java developer with 12 years of experience, now leading release engineering for 
 - IBM DB2 Academic Associate · 2013
 - Rational Application Developer (IBM) · 2012
 
-Technical Excellence Award (2018, 2019) · Best Employee of the Month · 3rd place, org-level ML & Data event
+Technical Excellence Award (2018, 2019) · Best Employee of the Month · 3rd place, org-level ML & Data Engineering event · on-the-spot awards for POCs and tool delivery
