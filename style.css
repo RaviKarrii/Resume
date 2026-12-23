@@ -1,0 +1,141 @@
+/* Print stylesheet for the resume PDF. A4, single column, no colour blocks —
+   kept deliberately plain so the PDF stays readable to ATS parsers. */
+
+@page {
+  size: A4;
+  margin: 12mm 15mm 11mm 15mm;
+}
+
+html {
+  font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+  font-size: 9pt;
+  line-height: 1.26;
+  color: #1a1a1a;
+}
+
+body {
+  margin: 0;
+}
+
+/* Name, title, contact and languages block */
+
+h1 {
+  font-size: 19pt;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.8mm 0;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1 + p {
+  margin: 0 0 1mm 0;
+  font-size: 10.2pt;
+  color: #333;
+}
+
+h1 + p + p {
+  margin: 0 0 1mm 0;
+  font-size: 9.2pt;
+  color: #333;
+}
+
+h1 + p + p + p {
+  margin: 0 0 3.2mm 0;
+  padding-bottom: 2mm;
+  border-bottom: 1.1pt solid #1a1a1a;
+  font-size: 8.8pt;
+  color: #555;
+}
+
+a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+/* Section headings */
+
+h2 {
+  font-size: 9.8pt;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  font-weight: 700;
+  margin: 2.7mm 0 1.4mm 0;
+  padding-bottom: 0.8mm;
+  border-bottom: 0.6pt solid #999;
+  break-after: avoid;
+}
+
+h2:first-of-type {
+  margin-top: 0;
+}
+
+/* Employer and role headings */
+
+h3 {
+  font-size: 10.4pt;
+  font-weight: 700;
+  margin: 2.6mm 0 0.6mm 0;
+  break-after: avoid;
+}
+
+h3 + p {
+  margin: 0 0 1mm 0;
+  font-size: 9pt;
+  color: #444;
+  break-after: avoid;
+}
+
+p {
+  margin: 0 0 1.1mm 0;
+}
+
+/* Project lines in the markdown are italic paragraphs */
+
+h3 ~ p em {
+  color: #333;
+}
+
+/* Lists */
+
+ul {
+  margin: 0 0 1.3mm 0;
+  padding-left: 4.4mm;
+}
+
+li {
+  margin: 0 0 0.45mm 0;
+  padding-left: 0.5mm;
+  break-inside: avoid;
+}
+
+li::marker {
+  color: #555;
+}
+
+ul ul {
+  margin: 0.7mm 0;
+  padding-left: 4mm;
+}
+
+ul ul li {
+  font-size: 9pt;
+}
+
+h3, h3 + p {
+  break-inside: avoid;
+}
+
+h2 + ul li {
+  margin-bottom: 0.5mm;
+}
+
+/* Two-column list, used for certifications to save vertical space */
+
+ul.cols {
+  columns: 2;
+  column-gap: 8mm;
+}
+
+ul.cols li {
+  break-inside: avoid;
+}
